@@ -8,6 +8,9 @@ The task is being approach in these steps:
     * Add jpa [datasource](https://stackoverflow.com/a/26549096/1804846)
     * Gradle has a task for it - [bootRepackage](https://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins-gradle-plugin.html#build-tool-plugins-gradle-repackage-configuration)
 * Build the docker container
+    * Created the [Dockerfile](https://github.com/sauloaguiar/medical-application/blob/entitiesRefactor/Dockerfile)
+    * Followed sample from [postgres](https://github.com/docker-library/postgres/blob/54053ad27ac099abff3d4964bf7460fb9c541d5d/9.6/Dockerfile)
+    * Spantree blog post on [docker](https://spantree.net/blog/2015/04/29/10-things-to-know-about-docker.html) and tips to create a [dockerfile](https://spantree.net/blog/2015/04/26/tips-docker.html).
 * Shell script
     * Move jar to working directory
     * Dir will have the docker container file descriptor
