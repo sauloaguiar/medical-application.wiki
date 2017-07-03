@@ -11,9 +11,15 @@ The task is being approach in these steps:
     * Created the [Dockerfile](https://github.com/sauloaguiar/medical-application/blob/entitiesRefactor/Dockerfile)
     * Followed sample from [postgres](https://github.com/docker-library/postgres/blob/54053ad27ac099abff3d4964bf7460fb9c541d5d/9.6/Dockerfile)
     * Spantree blog post on [docker](https://spantree.net/blog/2015/04/29/10-things-to-know-about-docker.html) and tips to create a [dockerfile](https://spantree.net/blog/2015/04/26/tips-docker.html).
+    * [Docker Getting Started](https://docs.docker.com/get-started/) and [Docker-Compose getting started](https://docs.docker.com/compose/gettingstarted/) sections were fundamental to get a better grasp of the overall procedure.
+    * This [spring-boot-docker-mysql](https://github.com/jiwhiz/spring-boot-docker-mysql) repo was a good source of knowledge for the whole task.
+    * We start both containers (postgres and application) using `docker run` command.
+       * For postgres we have: ```docker run --name database -p 8000:5432 -d postgres```
+       * For the application, we need to build the container: ```docker build -t application .``` and the start it: ```docker run -p 8080:8080 --link postgres:postgres -v ~/projects/demo:/usr/local/application-data -v ~/.gradle/:/root/.gradle/ application```
+    * The values in the ```application.properties``` file were updated to reflect the link address made available by the --link option in the docker run command
 * Shell script
-    * Move jar to working directory
-    * Dir will have the docker container file descriptor
+    * Calls the gradle tool inside the container to build the application from kotlin source
+    * Executes the application
     
 
 
