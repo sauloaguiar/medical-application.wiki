@@ -11,6 +11,7 @@ The task is being approach in these steps:
     * Created the [Dockerfile](https://github.com/sauloaguiar/medical-application/blob/entitiesRefactor/Dockerfile)
     * Followed sample from [postgres](https://github.com/docker-library/postgres/blob/54053ad27ac099abff3d4964bf7460fb9c541d5d/9.6/Dockerfile)
     * Spantree blog post on [docker](https://spantree.net/blog/2015/04/29/10-things-to-know-about-docker.html) and tips to create a [dockerfile](https://spantree.net/blog/2015/04/26/tips-docker.html).
+    * [Docker Compose in 12 minutes](https://www.youtube.com/watch?v=Qw9zlE3t8Ko)
     * [Docker Getting Started](https://docs.docker.com/get-started/) and [Docker-Compose getting started](https://docs.docker.com/compose/gettingstarted/) sections were fundamental to get a better grasp of the overall procedure.
     * This [spring-boot-docker-mysql](https://github.com/jiwhiz/spring-boot-docker-mysql) repo was a good source of knowledge for the whole task.
     * We start both containers (postgres and application) using `docker run` command.
